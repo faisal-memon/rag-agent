@@ -6,7 +6,7 @@ python-dotenv==1.2.4
 openai==3.72.0
 pydantic==2.14.4
 pydantic-settings==2.16.4
-python-multipart==0.0.34
+python-multipart==0.0.37
 liteparse==2.26.0
 dateparser==1.5.1
 
