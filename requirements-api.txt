@@ -10,7 +10,7 @@ python-multipart==0.0.34
 liteparse==2.26.0
 dateparser==1.5.1
 
-mcp==2.3.0
+mcp==2.4.1
 aioesphomeapi==46.35.0
 silero-vad==6.3
 webrtcvad-wheels==2.0.14.post1
