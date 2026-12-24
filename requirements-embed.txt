@@ -1,4 +1,4 @@
-psycopg[binary]==3.3.10
+psycopg[binary]==3.3.11
 pgvector==0.5.1
 python-dotenv==1.2.4
 openai==3.72.0
