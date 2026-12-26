@@ -1,6 +1,6 @@
 psycopg[binary]==3.3.10
 pgvector==0.5.1
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 openai==3.72.0
 pydantic==2.14.4
 pydantic-settings==2.16.4
